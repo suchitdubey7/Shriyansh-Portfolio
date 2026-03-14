@@ -6,7 +6,7 @@
   <title>Shriyansh Jain — Strategy | Finance | Leadership</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700;1,900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -51,7 +51,6 @@
       text-decoration: none;
     }
     .logo span {
-      font-family: 'Playfair Display', serif;
       font-style: italic;
       font-weight: 700;
       color: var(--purple);
@@ -121,11 +120,10 @@
       color: var(--ink);
     }
     .hero-headline .line.accent {
-      font-family: 'Playfair Display', serif;
       font-style: italic;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--purple);
-      letter-spacing: -2px;
+      letter-spacing: -3px;
     }
 
     .hero-bio {
@@ -188,8 +186,7 @@
       font-weight: 900; letter-spacing: -1.5px; line-height: 1.0;
     }
     .section-title .italic {
-      font-family: 'Playfair Display', serif;
-      font-style: italic; font-weight: 700;
+      font-style: italic; font-weight: 900;
       color: var(--purple);
     }
 
@@ -211,7 +208,7 @@
       font-size: 13px; font-weight: 600;
     }
     .about-stats {
-      display: grid; grid-template-columns: 1fr 1fr;
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
       gap: 20px;
     }
     .stat-card {
@@ -247,12 +244,13 @@
 
     .exp-logo {
       width: 52px; height: 52px; border-radius: 14px;
-      background: var(--bg-dark);
+      background: #fff;
+      border: 1.5px solid rgba(0,0,0,0.08);
       display: flex; align-items: center; justify-content: center;
       font-size: 22px; flex-shrink: 0;
       overflow: hidden;
     }
-    .exp-logo img { width: 100%; height: 100%; object-fit: cover; }
+    .exp-logo img { width: 100%; height: 100%; object-fit: contain; }
 
     .exp-info .role {
       font-size: 17px; font-weight: 700; color: var(--ink);
@@ -335,8 +333,7 @@
       margin-bottom: 48px;
     }
     .contact-title .italic {
-      font-family: 'Playfair Display', serif;
-      font-style: italic; font-weight: 700; color: var(--purple);
+      font-style: italic; font-weight: 900; color: var(--purple);
     }
     .contact-links { display: flex; flex-direction: column; gap: 16px; }
     .contact-link {
@@ -399,7 +396,7 @@
       nav { padding: 16px 24px; }
       #cube-canvas { width: 320px; height: 320px; right: -80px; bottom: 0; }
       .about-grid { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: 1fr 1fr; }
+      .about-stats { grid-template-columns: 1fr 1fr 1fr; }
       .edu-grid { grid-template-columns: 1fr; }
       .ach-grid { grid-template-columns: 1fr; }
       .exp-item { grid-template-columns: auto 1fr; }
@@ -491,10 +488,6 @@
         <div class="stat-label">Leading Organisations</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">₹<span style="font-size:36px">AUM</span></div>
-        <div class="stat-label">Asset Strategy Focus</div>
-      </div>
-      <div class="stat-card">
         <div class="stat-num" style="font-size:32px;">CA 40<span style="color:var(--purple)">u40</span></div>
         <div class="stat-label">Top CA Recognition</div>
       </div>
@@ -510,8 +503,8 @@
   <div class="exp-list stagger">
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#1a1a2e;">
-        <span style="font-size:11px;font-weight:800;color:#e6c87a;letter-spacing:-0.5px;">mo</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/motilaloswal.com" alt="Motilal Oswal" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:10px;font-weight:800;color:#1a1a2e;\'>MO</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Senior Vice President — Strategy</div>
@@ -522,8 +515,8 @@
     </div>
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#e63946;">
-        <span style="font-size:12px;font-weight:800;color:#fff;">KMB</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/kotak.com" alt="Kotak Mahindra Bank" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:10px;font-weight:800;color:#e63946;\'>KMB</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Vice President — Retail Asset Strategy</div>
@@ -534,8 +527,8 @@
     </div>
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#003087;">
-        <span style="font-size:10px;font-weight:800;color:#fff;">SBIG</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/sbigeneral.in" alt="SBI General Insurance" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:9px;font-weight:800;color:#003087;\'>SBIG</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Lead — Strategy, Innovation &amp; Customer Experience</div>
@@ -546,8 +539,8 @@
     </div>
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#003087;">
-        <span style="font-size:10px;font-weight:800;color:#fff;">SBIG</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/sbigeneral.in" alt="SBI General Insurance" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:9px;font-weight:800;color:#003087;\'>SBIG</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Executive Assistant to CEO</div>
@@ -558,8 +551,8 @@
     </div>
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#ff6600;">
-        <span style="font-size:12px;font-weight:800;color:#fff;">IIFL</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/iifl.com" alt="IIFL" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:10px;font-weight:800;color:#ff6600;\'>IIFL</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Executive Assistant to Chairman</div>
@@ -570,8 +563,8 @@
     </div>
 
     <div class="exp-item">
-      <div class="exp-logo" style="background:#007bff;">
-        <span style="font-size:11px;font-weight:800;color:#fff;">HPCL</span>
+      <div class="exp-logo" style="background:#fff;padding:4px;">
+        <img src="https://logo.clearbit.com/hindustanpetroleum.com" alt="HPCL" style="width:100%;height:100%;object-fit:contain;" onerror="this.parentElement.innerHTML='<span style=\'font-size:9px;font-weight:800;color:#007bff;\'>HPCL</span>'">
       </div>
       <div class="exp-info">
         <div class="role">Finance Officer</div>
